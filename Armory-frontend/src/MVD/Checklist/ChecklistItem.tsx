@@ -1,10 +1,17 @@
 import type { CheckItem } from "./types";
 
-export default function ChecklistItem({ task, id }: CheckItem) {
+export default function ChecklistItem({ task }: CheckItem) {
+  let formatTask = task.replaceAll(" ", "");
   return (
     <div>
-      <input type="checkbox" id={id + "Status"} name={id + "Status"} />
-      <label htmlFor={id + "Status"}>{task}</label>
+      <label>
+        <input
+          type="checkbox"
+          id={formatTask + "Status"}
+          name={formatTask + "Status"}
+        />
+        {task}
+      </label>
     </div>
   );
 }

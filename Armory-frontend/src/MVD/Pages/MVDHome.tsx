@@ -5,28 +5,25 @@ var tiers: CheckTier[] = [
   {
     title: "Good",
     tasks: [
-      { task: "Work", id: 0 },
-      { task: "Eat", id: 1 },
-      { task: "Basic Exercise", id: 2 },
-      { task: "Hygiene", id: 3 },
+      { task: "Work" },
+      { task: "Eat" },
+      { task: "Basic Exercise" },
+      { task: "Hygiene" },
     ],
-    id: 0,
   },
   {
     title: "Great",
     tasks: [
-      { task: "Next day prep", id: 0 },
-      { task: "Dedicated workout", id: 1 },
-      { task: "Journal", id: 2 },
-      { task: "Reading", id: 3 },
+      { task: "Next day prep" },
+      { task: "Dedicated workout" },
+      { task: "Journal" },
+      { task: "Reading" },
     ],
-    id: 1,
   },
 
   {
     title: "Excellent",
-    tasks: [{ task: "30 min project time", id: 0 }],
-    id: 2,
+    tasks: [{ task: "30 min project time" }],
   },
 ];
 
