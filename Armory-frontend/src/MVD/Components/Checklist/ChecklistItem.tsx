@@ -1,4 +1,4 @@
-import type { CheckItem } from "./types";
+import type { CheckItem } from "../types";
 
 export default function ChecklistItem({ task, completion }: CheckItem) {
   let formatTask = task.replaceAll(" ", "");

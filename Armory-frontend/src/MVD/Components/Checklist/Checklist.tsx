@@ -1,5 +1,5 @@
 import ChecklistTier from "./ChecklistTier";
-import type { CheckData } from "./types";
+import type { CheckData } from "../types";
 
 export default function Checklist({ tiers }: CheckData) {
   return (

@@ -1,5 +1,5 @@
 import Checklist from "../Components/Checklist/Checklist";
-import type { CheckTier } from "../Components/Checklist/types";
+import type { CheckTier } from "../Components/types";
 
 var tiers: CheckTier[] = [
   {
