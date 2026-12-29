@@ -5,8 +5,10 @@ export default function ChecklistTier({ tasks, title }: CheckTier) {
   return (
     <div style={{ display: "flex", flexDirection: "column" }}>
       <h2>{title}</h2>
-      {tasks.map(({ task }, index) => {
-        return <ChecklistItem task={task} key={index} />;
+      {tasks.map(({ task, completion }, index) => {
+        return (
+          <ChecklistItem task={task} completion={completion} key={index} />
+        );
       })}
     </div>
   );
