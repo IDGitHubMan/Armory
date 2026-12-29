@@ -5,7 +5,7 @@ export interface CommonplaceEntry {
   notes: string;
   author: number;
   source: number;
-  date: Date;
+  date: string;
 }
 
 export interface Author {
@@ -18,6 +18,7 @@ export interface Source {
   id: number;
   author: number;
   name: string;
+  type: number;
 }
 
 export interface Tag {
