@@ -1,17 +1,29 @@
 import type { CheckItem } from "./types";
 
-export default function ChecklistItem({ task }: CheckItem) {
+export default function ChecklistItem({ task, completion }: CheckItem) {
   let formatTask = task.replaceAll(" ", "");
   return (
     <div>
-      <label>
-        <input
-          type="checkbox"
-          id={formatTask + "Status"}
-          name={formatTask + "Status"}
-        />
-        {task}
-      </label>
+      {completion ? (
+        <label>
+          <input
+            type="checkbox"
+            id={formatTask + "Status"}
+            name={formatTask + "Status"}
+            checked
+          />
+          {task}
+        </label>
+      ) : (
+        <label>
+          <input
+            type="checkbox"
+            id={formatTask + "Status"}
+            name={formatTask + "Status"}
+          />
+          {task}
+        </label>
+      )}
     </div>
   );
 }

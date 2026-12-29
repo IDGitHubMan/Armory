@@ -1,5 +1,6 @@
 export interface CheckItem {
   task: string;
+  completion: boolean;
 }
 
 export interface CheckTier {
